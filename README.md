@@ -2,7 +2,7 @@
 
 以 Python、Streamlit、Plotly、Pandas 與 NumPy 製作的本機量化研究專題，使用 TXFR1 台指期 1 分 K CSV，支援 1、5、15、30、60 分鐘回測、SMA 指標、成交標記與累計損益圖。
 
-## 教授試用
+## 試用
 
 公開示範版部署在 Streamlit Community Cloud 時，請選 `public_app.py` 作為入口。公開版使用內建 5/20 SMA 示範策略，不開放訪客輸入任意 Python 程式碼；日期區間與回測週期仍可調整。
 
