@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Temporary work and local strategy drafts
+/work/
+/strategies/my_strategy.py
+/strategies/my_strategy1.py
+
+# Public project data: include the TXFR1 CSV files
+/data/raw/*
+!/data/raw/.gitkeep
+!/data/raw/*.csv
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Local secrets
+.streamlit/secrets.toml
+.env
+.env.*
